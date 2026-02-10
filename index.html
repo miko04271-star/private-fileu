@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>For Princess Unathi</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<audio id="bgm" src="song.mp3" loop></audio>
+<button id="musicBtn" aria-label="music">▶</button>
+
+<section class="view enter" id="v-intro">
+<div class="card" style="position:relative;overflow:hidden;">
+<h1>Princess Unathi… you’ve been selected 💘</h1>
+<p>Only one girl gets this message today.</p>
+<button class="btn primary" id="toHome">Find out why 💌</button>
+<div class="hearts-bg">
+<span style='left:0%;animation-delay:0s;'>❤️</span><span style='left:8%;animation-delay:1s;'>❤️</span><span style='left:16%;animation-delay:2s;'>❤️</span><span style='left:24%;animation-delay:3s;'>❤️</span><span style='left:32%;animation-delay:4s;'>❤️</span><span style='left:40%;animation-delay:5s;'>❤️</span><span style='left:48%;animation-delay:6s;'>❤️</span><span style='left:56%;animation-delay:7s;'>❤️</span><span style='left:64%;animation-delay:8s;'>❤️</span><span style='left:72%;animation-delay:9s;'>❤️</span><span style='left:80%;animation-delay:10s;'>❤️</span><span style='left:88%;animation-delay:11s;'>❤️</span>
+</div>
+</div>
+</section>
+
+<section class="view hidden" id="v-home">
+<div class="card" id="homeCard">
+<h1>Hey, Nathiibear 💖</h1>
+<img src="q.gif" style="max-width:180px;margin:10px auto;display:block;">
+<div class="countdown" id="cd"></div>
+<h2>Will you be my Valentine?</h2>
+<button class="btn primary" id="yesBtn">YES</button>
+<button class="btn secondary" id="noBtn">NO</button>
+</div>
+</section>
+
+<section class="view hidden" id="v-congrats">
+<div class="card">
+<img src="congrats.gif" style="max-width:320px;margin:10px auto;display:block;">
+<h1>Happy Valentine Day Baby! 💍</h1>
+<p>Every second with you is a celebration.</p>
+<button class="btn primary" id="toGifts">See my gifts →</button>
+</div>
+</section>
+
+<section class="view hidden" id="v-gifts">
+<div class="card">
+<h1>Something for You</h1>
+<div class="grid3">
+<div class="tile" id="gift1"><img src="gift1.gif"><p>Gift 1</p></div>
+<div class="tile" id="gift2"><img src="gift2.gif"><p>Gift 2</p></div>
+<div class="tile" id="gift3"><img src="gift3.gif"><p>Gift 3</p></div>
+</div>
+</div>
+</section>
+
+<section class="view hidden" id="v-quiz">
+<div class="card">
+<img src="quiz-top.gif" style="max-width:280px;margin:0 auto;display:block;">
+<h1>Quick Quiz 💗</h1>
+<div class="quiz-q"><b>Who loves harder?</b>
+<div class="answers">
+<button class="btn secondary">You</button>
+<button class="btn secondary">Me</button>
+<button class="btn secondary">We’re tied</button>
+<button class="btn secondary">I’m winning slowly 😏</button>
+</div></div>
+<div class="quiz-q"><b>What makes me weak?</b>
+<div class="answers">
+<button class="btn secondary">Your eyes</button>
+<button class="btn secondary">Your voice</button>
+<button class="btn secondary">Your laugh</button>
+<button class="btn secondary">Your existence</button>
+</div></div>
+<div class="quiz-q"><b>If we had a movie, it would be:</b>
+<div class="answers">
+<button class="btn secondary">Romance</button>
+<button class="btn secondary">Comedy</button>
+<button class="btn secondary">Drama</button>
+<button class="btn secondary">Cute chaos</button>
+</div></div>
+<div class="quiz-q"><b>What are we?</b>
+<div class="answers">
+<button class="btn secondary">Cute</button>
+<button class="btn secondary">Power couple</button>
+<button class="btn secondary">Soulmates</button>
+<button class="btn secondary">All of the above</button>
+</div></div>
+<button class="btn primary" id="submitQuiz">Finish</button>
+<p id="quizResult"></p>
+<button class="btn secondary backToGifts">Back</button>
+</div>
+</section>
+
+<section class="view hidden" id="v-letter">
+<div class="card">
+<h1>A Letter For You ❤️</h1>
+<div style="background:#fff6d9;padding:16px;border-radius:16px;text-align:left;max-width:640px;margin:0 auto;">
+<p><b>My Princess Unathi ❤️,</b></p>
+<p>Hiiii my baby, Nathiibear 🥹❤️</p>
+<p>I just want you to know I’m proud of you, I admire you, and I’m grateful for you.<br>
+Thank you for being you, an Angel sent from God to save me, Thank you for choosing me, thank you for being the Greatest of all time 🥹🥹🥰❤️❤️❤️</p>
+<p>You bring so much light into my life, even on the quiet days. I love how we joke, how we laugh, and how we always find our way back to each other. 🥰🥰❤️❤️❤️</p>
+<p>I can’t wait for more memories, more late talks, more road trips, and more moments that only make sense to us.</p>
+<p>PxU till infinity and beyond 🚀💫</p>
+<p>I love you more than anything and anyone 🥹🥹🥰🥰❤️❤️</p>
+<p>Happy Valentine’s Day, my heart. ❤️<br>— <b>Dr P</b></p>
+</div>
+<button class="btn secondary backToGifts">Back</button>
+</div>
+</section>
+
+
+<section class="view hidden" id="v-photos">
+  <div class="card photoCard">
+    <h1 class="photoTitle">PxU Chronicles ❤️</h1>
+    <div class="photoFrame">
+      <div class="photoGrid">
+
+        <div class="polaroid2" style="--rot:-2.0deg">
+          <div class="photoWrap"><img src="p1.jpg" alt="Greatest in Black 🖤"></div>
+          <div class="cap2">Greatest in Black 🖤</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:1.8deg">
+          <div class="photoWrap"><img src="p2.jpg" alt="Our pizza ritual 🍕"></div>
+          <div class="cap2">Our pizza ritual 🍕</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:-1.5deg">
+          <div class="photoWrap"><img src="p3.jpg" alt="Park chaos 😜"></div>
+          <div class="cap2">Park chaos 😜</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:1.4deg">
+          <div class="photoWrap"><img src="p4.jpg" alt="Coffee kisses ☕"></div>
+          <div class="cap2">Coffee kisses ☕</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:-1.2deg">
+          <div class="photoWrap"><img src="p5.jpg" alt="Mom & Dad 🧑🏽‍❤️‍👩🏽"></div>
+          <div class="cap2">Mom & Dad 🧑🏽‍❤️‍👩🏽</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:1.6deg">
+          <div class="photoWrap"><img src="p6.jpg" alt="Wrapped in us 🤍"></div>
+          <div class="cap2">Wrapped in us 🤍</div>
+        </div>
+    
+</div>
+          <div class="cap2">Sweet Hello</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:1.8deg">
+          <div class="photoWrap"><img src="p2.jpg" alt="True Smile"></div>
+          <div class="cap2">True Smile</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:-1.5deg">
+          <div class="photoWrap"><img src="p3.jpg" alt="Perfect Day"></div>
+          <div class="cap2">Perfect Day</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:1.4deg">
+          <div class="photoWrap"><img src="p4.jpg" alt="Only Us"></div>
+          <div class="cap2">Only Us</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:-1.2deg">
+          <div class="photoWrap"><img src="p5.jpg" alt="My Home"></div>
+          <div class="cap2">My Home</div>
+        </div>
+    
+        <div class="polaroid2" style="--rot:1.6deg">
+          <div class="photoWrap"><img src="p6.jpg" alt="Forever Us"></div>
+          <div class="cap2">Forever Us</div>
+        </div>
+    
+      </div>
+    </div>
+    <button class="btn secondary backToGifts" style="margin-top:14px;">Back</button>
+  </div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
